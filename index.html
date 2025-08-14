@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Image Steganography</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Image Steganography</h1>
+        <div class="operation-container">
+            <div class="operation">
+                <h2>Encode Message</h2>
+                <div class="form-group">
+                    <label for="encode-image-input">Upload Image:</label>
+                    <input type="file" id="encode-image-input" accept="image/*">
+                </div>
+                <div class="form-group">
+                    <label for="secret-message">Secret Message:</label>
+                    <textarea id="secret-message" rows="4" placeholder="Enter your secret message..."></textarea>
+                </div>
+                <button id="encode-button">Encode</button>
+                <div class="image-container">
+                    <h3>Encoded Image:</h3>
+                    <canvas id="encoded-canvas"></canvas>
+                    <a id="download-link" style="display: none;">Download Encoded Image</a>
+                </div>
+            </div>
+
+            <div class="operation">
+                <h2>Decode Message</h2>
+                <div class="form-group">
+                    <label for="decode-image-input">Upload Image to Decode:</label>
+                    <input type="file" id="decode-image-input" accept="image/*">
+                </div>
+                <button id="decode-button">Decode</button>
+                <div class="result-container">
+                    <h3>Decoded Message:</h3>
+                    <p id="decoded-message"></p>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
